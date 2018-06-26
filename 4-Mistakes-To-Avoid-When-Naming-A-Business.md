@@ -1,6 +1,6 @@
 Picking a business name is one of the most important things that you can do for your startup business. It sets the tone for all your future marketing and branding efforts and helps to create a positive impression on clients and investors alike. But not all brand names are alike – some are absolutely boring and uninspiring, while some are quirky but too hard to relate to. If you are looking for [business name ideas](https://www.brandroot.com/free-business-name-ideas), here are a few mistakes to avoid: 
 
-**Choosing a very long name: **
+**Choosing a very long name:**
 
 Long business names are not only difficult to spell, they hard to remember as well. It is easier to recollect shorter names easily than longer names. Names made of 4 or 5 letters are easy to market and can be communicated clearly. There’s a reason why names like eBay and Sedo work - they’re memorable and short. At Brandroot, we offer thousands of 4 -5 lettered brand names for sale. 
 
@@ -18,4 +18,4 @@ Picking a brand name may seem easier said than done, but there are hundreds of t
 
 If you need help to find a domain name for your business, visit us - we can help you pick one!
 
-**Author Bio:**The Author manages Brandroot, an online platform where thousands of quirky and original brand names are categorized according to the industry. To know how to name a business, visit [https://www.brandroot.com/](https://www.brandroot.com/) 
+**Author Bio:** The Author manages Brandroot, an online platform where thousands of quirky and original brand names are categorized according to the industry. To know how to name a business, visit [https://www.brandroot.com/](https://www.brandroot.com/) 
